@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Dragon.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: ce7c1ed534fb51548baa60abb8b463a6
+  - enabled: 1
+    path: Assets/Scenes/Dragon.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Balloon.unity
+    guid: 625cc0275fdccfd4090d8600a8f62177
+  - enabled: 1
+    path: Assets/Scenes/winnerballon.unity
+    guid: 72b98145cc9c8864b9cc48ae4aaa6c5c
+  - enabled: 1
+    path: Assets/Scenes/Harvest.unity
+    guid: 954c1bcb3f08a514d9b22913612b5929
+  - enabled: 1
+    path: Assets/Scenes/WinScene.unity
+    guid: d03ea8b4ce9a7014e9cff845cb4b4cd0
+  - enabled: 1
+    path: Assets/Scenes/Diver.unity
+    guid: 89f405664c53a35499e67a03422bc9bc
+  - enabled: 1
+    path: Assets/Scenes/diverwin.unity
+    guid: d83969d36d74c4b4ea7f4fe0012f55ca
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
